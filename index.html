@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, My Love 💕</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Prompt:wght@200;300;400;500;600&family=Quicksand:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div id="particles-container"></div>
+    <div class="sparkles-container" id="sparkles"></div>
+
+    <!-- Landing Page -->
+    <section id="landing">
+        <div class="landing-content fade-in">
+            <div class="crown">👑</div>
+            <h1 class="title glow-text">Happy Birthday</h1>
+            <div class="divider">
+                <span class="heart-divider">💖</span>
+            </div>
+            <h2 class="subtitle">แด่คนที่พิเศษที่สุดในชีวิต</h2>
+            <p class="landing-desc">เตรียมตัวรับความประทับใจ...</p>
+            <button id="start-btn" class="btn pulse-btn">
+                <span>เปิดดูของขวัญ</span>
+                <span class="btn-icon">💝</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Slideshow -->
+    <section id="slideshow" class="hidden">
+        <div class="slide-wrapper">
+            <div class="slides-container" id="slides-container">
+                <!-- Slides injected by JS -->
+            </div>
+        </div>
+
+        <div class="slide-dots" id="slide-dots"></div>
+
+        <div class="controls">
+            <button id="prev-btn" class="control-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+            <span class="slide-counter" id="slide-counter">1 / 7</span>
+            <button id="next-btn" class="control-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+        </div>
+
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+    </section>
+
+    <!-- Music Player -->
+    <div id="music-player">
+        <button id="music-toggle" class="music-btn">
+            <span class="music-icon">🎵</span>
+            <div class="music-wave">
+                <span></span><span></span><span></span>
+            </div>
+        </button>
+        <audio id="bg-music" loop autoplay>
+            <source src="Stephanie Poetri - I Love You 3000 Lyrics.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
